@@ -10,15 +10,20 @@
 ### Pros:
 
 * Es una herramienta con buena documentación y soporte de la comunidad
+* Fácil de instalar
+* Facilidad para categorizar las pruebas
+* Solución “out the box”. Por lo general no requiere instalar nada mas de lo que viene con las herramientas
 * Utiliza Javascript y el código se encola en promesas, lo que evita el uso intensivo de sentencias para esperar por determinado tiempo
 * Se pueden escribir comandos reutilizables, que se pueden compartir con el resto del equipo para evitar duplicar código
 * La ejecución de las pruebas es relativamente rápida en navegadores basados en Chromium
 
 ### Contras:
 
-* Se require un amplio conocimiento en selectores, jquery, y comandos propios de la herramienta para lograr ejecutar los escenarios de pruebas
+* Se requiere un amplio conocimiento en selectores, jquery, y comandos propios de la herramienta para lograr ejecutar los escenarios de pruebas
 * Hay varios errores que no son intuitivos o fáciles de resolver, especialmente en los que hay redireccionamientos internamente en aplicaciones tipo SPA (https://github.com/cypress-io/cypress/issues/5731)
-* A pesar de la funcionalidad basada en promesas, en muchas ocasiones se require poner sentencias que dentengan la ejecución, o incluso interceptar las peticiones asíncronas para detectar en qué momento hacer una aserción.
+* A pesar de la funcionalidad basada en promesas, en muchas ocasiones se requiwre poner sentencias que detengan la ejecución, o incluso interceptar las peticiones asíncronas para detectar en qué momento hacer una aserción.
+* Da la sensación de tener un producto beta por las ejecuciones fallidas que realiza
+* Solo utiliza javascript para la programación de las pruebas
 
 
 ## Análisis de Cucumber + Webdriver:
