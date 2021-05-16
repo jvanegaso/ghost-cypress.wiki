@@ -1,4 +1,11 @@
-Ejecución de test en versión 3.3.0
+## Ejecución de test en versión 3.3.0
+
+
+| Id           | Nombre                                              | Resumen                                                                                                      | Detalla | Revisa |
+| ------------ | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ------- | ------ |
+| [HU01](HU01) | Consultar catálogo de álbumes                       | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan       | Wilmar        |  Luismi      |
+
+
 
 Create and Publish page
 Should create a page and publish it!failed
