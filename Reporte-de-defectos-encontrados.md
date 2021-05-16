@@ -1,15 +1,9 @@
 ## Ejecución de test en versión 3.3.0
 
 
-| Id           | Nombre                                              | Resumen                                                                                                      | Detalla | Revisa |
-| ------------ | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ------- | ------ |
-| [HU01](HU01) | Consultar catálogo de álbumes                       | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan       | Wilmar        |  Luismi      |
-
-
-
-Create and Publish page
-Should create a page and publish it!failed
-TEST BODY
+| Grupo           | Nombre Test| Resultado| Comentario|
+| ------------ | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ------- |
+| Create and Publish page | Should create a page and publish it!| failed| TEST BODY
 1
 visit
 http://localhost:2368/ghost/#/signin
@@ -76,7 +70,13 @@ cypress/support/page-objects/publish-page.js:10:19
      |                   ^
   11 |     }
   12 | 
-  13 |     getPanelPage() { 
+  13 |     getPanelPage() {  |
+
+
+
+
+
+
 View stack trace
  Print to console
 Delete page
