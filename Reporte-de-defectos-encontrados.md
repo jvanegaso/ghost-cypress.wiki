@@ -1,5 +1,7 @@
 ## Ejecución de test en versión 3.3.0
 
+## Total Test: 24, Positivos: 22, Negativos: 4, Tiempo: 134 segundos.
+
 
 | Grupo           | Nombre Test| Resultado| Comentario|
 | ------------ | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ------- |
@@ -245,3 +247,13 @@ Should show an error whether the new password is insecurepassed
 Password Management :: Update the Password
 Should show update the passwordpassed
 should not be able to login with old password
+
+## Ejecución de test en versión 3.4
+
+## Total Test: 26, Positivos: 14, Negativos: 12, Tiempo: 123 segundos.
+
+
+| Grupo           | Nombre Test| Resultado| Comentario|
+| ------------ | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ------- |
+| | | | 
+
