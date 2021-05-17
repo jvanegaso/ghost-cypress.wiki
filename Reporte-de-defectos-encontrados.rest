@@ -41,71 +41,7 @@ ttp://localhost:2368/ghost/#/signin (xhr) GET 200 /ghost/api/v3/admin/config/ (x
 
 | Grupo           | Nombre Test| Resultado| Comentario|
 | ------------ | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ------- |
-
-
-
-Create and Publish page
-Should create a page and publish it!failed
-TEST BODY
-1
-visit
-http://localhost:2370/ghost/#/signin
-2
-get
-input[name="identification"]
-(xhr)
-GET 403 /ghost/api/v3/admin/users/me/?include=roles
-(xhr)
-GET 200 /ghost/api/v3/admin/site/
-(xhr)
-GET 200 /ghost/api/v3/admin/authentication/setup/
-3
-type
-w.martinezq@uniandes.edu.co
-4
-get
-input[name="password"]
-5
-type
-AbcDefgHi#2021
-6
-get
-button.login
-7
-click
-(xhr)
-POST 201 /ghost/api/v3/admin/session
-8
-visit
-http://localhost:2368/ghost/#/pages
-CypressError
-cy.visit() failed because you are attempting to visit a URL that is of a different origin.
-
-The new URL is considered a different origin because the following parts of the URL are different:
-
-  > port
-
-You may only cy.visit() same-origin URLs within a single test.
-
-The previous URL you visited was:
-
-  > 'http://localhost:2370'
-
-You're attempting to visit this URL:
-
-  > 'http://localhost:2368'
-
-You may need to restructure some of your test code to avoid this problem.Learn more
-cypress/integration/ghost/pages/pages-create-spec.js:17:12
-  15 |         // Given a user autenticated 
-  16 |         cy.login(null, null, true);
-> 17 |         cy.visit('http://localhost:2368/ghost/#/pages');
-     |            ^
-  18 | 
-  19 |         // When a user creates a page 
-  20 |         //publishPage.getPageMenu().click(); 
-View stack trace
- Print to console
+| Create and Publish page| Should create a page and publish it!|failed|TEST BODY 1 visit http://localhost:2370/ghost/#/signin 2 get input[name="identification"] (xhr) GET 403 /ghost/api/v3/admin/users/me/?include=roles (xhr) GET 200 /ghost/api/v3/admin/site/ (xhr) GET 200 /ghost/api/v3/admin/authentication/setup/ 3 type w.martinezq@uniandes.edu.co 4 get input[name="password"] 5 type AbcDefgHi#2021 6 get button.login 7 click (xhr) POST 201 /ghost/api/v3/admin/session 8 visit http://localhost:2368/ghost/#/pages CypressError cy.visit() failed because you are attempting to visit a URL that is of a different origin. The new URL is considered a different origin because the following parts of the URL are different: > port You may only cy.visit() same-origin URLs within a single test. The previous URL you visited was: > 'http://localhost:2370' You're attempting to visit this URL: > 'http://localhost:2368' You may need to restructure some of your test code to avoid this problem.Learn more cypress/integration/ghost/pages/pages create-spec.js:17:12 15|         // Given a user autenticated  16|         cy.login(null, null, true); > 17 |         cy.visit('http://localhost:2368/ghost/#/pages'); ^ 18 19 // When a user creates a page 20 //publishPage.getPageMenu().click();  View stack trace Print to console|
 Delete page
 Should delete a page!failed
 TEST BODY
