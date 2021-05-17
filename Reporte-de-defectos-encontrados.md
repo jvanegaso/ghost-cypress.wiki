@@ -45,128 +45,21 @@ GET (canceled) /ghost/api/v3/admin/settings/?group=site,theme,private,members,po
 |UnPublishPage page|Should delete a page!|failed|TEST BODY 1 visit http://localhost:2370/ghost/#/signin 2 get input[name="identification"] (xhr)
 GET 403 /ghost/api/v3/admin/users/me/?include=roles (xhr) GET 200 /ghost/api/v3/admin/site/ (xhr) GET 200 /ghost/api/v3/admin/authentication/setup/ 3 type w.martinezq@uniandes.edu.co 4 get input[name="password"] 5 type AbcDefgHi#2021 6 get button.login 7 click (xhr) POST --- /ghost/api/v3/admin/session 8 visit http://localhost:2368/ghost/#/pages CypressError cy.visit() failed because you are attempting to visit a URL that is of a different origin.  The new URL is considered a different origin because the following parts of the URL are different: > port ou may only cy.visit() same-origin URLs within a single test. The previous URL you visited was: > 'http://localhost:2370' You're attempting to visit this URL:> 'http://localhost:2368'You may need to restructure some of your test code to avoid this problem.Learn more cypress/integration/ghost/pages/pages-unpublish-spec.js:17:12 15 // Given a user autenticated 16 cy.login(null, null, true);> 17 cy.visit('http://localhost:2368/ghost/#/pages');  ^ 18 19  unPublishPage.getMiniPageTittle().click(); 20 View stack trace Print to console|
 |Gestion de post|Deberia publicar el post de manera correcta|failed| BEFORE ALL 1 visit http://localhost:2370/ghost/#/signin 2 get input[name="identification"] (xhr) GET 403 /ghost/api/v3/admin/users/me/?include=roles (xhr) GET 200 /ghost/api/v3/admin/site/ (xhr) GET 200 /ghost/api/v3/admin/authentication/setup/ 3 type w.martinezq@uniandes.edu.co 4 get input[name="password"] 5 type AbcDefgHi#2021 6 get button.login 7 click (xhr) POST 201 /ghost/api/v3/admin/session TEST BODY 1 visit http://localhost:2370/ghost/#/signin 2 get input[name="identification"] 3 type w.martinezq@uniandes.edu.co (xhr) GET 200 /ghost/api/v3/admin/config/ (xhr) GET 200 /ghost/api/v3/admin/settings/? roup=site,theme,private,members,portal,newsletter,email,amp,labs,slack,unsplash,views,firstpromoter (xhr) GET 200 /ghost/api/v3/admin/users/me/? nclude=roles (xhr) GET 200 /changelog.json (xhr) GET 200 /ghost/api/v3/admin/notifications/ (new url) http://localhost:2370/ghost/#/site get input[name="password"] 0 AssertionError Timed out retrying after 4000ms: Expected to find element: input[name="password"], but never found it. cypress/support/page-objects/login-page.js:15:15 13 14 getPasswordInput() { > 15     return cy.get(this.txtPassword);  ^  16    }  17   18 getLoginButton() { View stack trace  Print to console|
-Staff Invitation
-If email field is null invite peoplepassed
-Should invite peoplepassed
-Should resend invitationpassed
-If email user is registered invite peoplepassed
-Staff User
-Staff user account change name nullpassed
-Staff user account change namepassed
-Staff user account websitepassed
-Staff user account change biopassed
-Authentication Management
-Should show an error message whether user and password are wrongpassed
-Should show an error message whether the user is emptypassed
-Should show an error message whether the password is emptypassed
-Should show an error message whether the user and password are emptypassed
-Should display an error message whether the user clicks on Forgot My Password btn, without emailpassed
-Should login with right user and passwordpassed
-Should block the user to go to /site page if session is no longer activefailed
-TEST BODY
-(xhr)
-GET 200 /ghost/api/v3/admin/site/
-1
-visit
-http://localhost:2370/ghost/#/signin
-(xhr)
-GET (canceled) /ghost/api/v3/admin/authentication/setup/
-2
-get
-input[name="identification"]
-(xhr)
-GET 403 /ghost/api/v3/admin/users/me/?include=roles
-(xhr)
-GET 200 /ghost/api/v3/admin/site/
-(xhr)
-GET 200 /ghost/api/v3/admin/authentication/setup/
-3
-type
-w.martinezq@uniandes.edu.co
-4
-get
-input[name="password"]
-5
-type
-AbcDefgHi#2021
-6
-get
-button.login
-7
-click
-(xhr)
-POST 201 /ghost/api/v3/admin/session
-8
-clearCookies
-9
-visit
-http://localhost:2370/ghost/#/signin
-10
-reload
-(xhr)
-GET (canceled) /ghost/api/v3/admin/config/
-(xhr)
-GET (canceled) /ghost/api/v3/admin/settings/?group=site,theme,private,members,portal,newsletter,email,amp,labs,slack,unsplash,views,firstpromoter
-(xhr)
-GET (canceled) /ghost/api/v3/admin/users/me/?include=roles
-11
-url
-12
-assert
-expected http://localhost:2370/ghost/#/signin to include #/signin
-13
-wait
-2000
-(xhr)
-GET 200 /ghost/api/v3/admin/users/me/?include=roles
-(xhr)
-GET 200 /ghost/api/v3/admin/site/
-(xhr)
-GET 200 /ghost/api/v3/admin/config/
-(xhr)
-GET 200 /ghost/api/v3/admin/settings/?group=site,theme,private,members,portal,newsletter,email,amp,labs,slack,unsplash,views,firstpromoter
-(xhr)
-GET 200 /ghost/api/v3/admin/notifications/
-(xhr)
-GET (canceled) /changelog.json
-(xhr)
-GET 200 /ghost/api/v3/admin/authentication/setup/
-(page load)
---page loaded--
-(new url)
-http://localhost:2370/#/site
-14
-visit
-http://localhost:2370/ghost/#/site
-15
-url
-16
-assert
-expected http://localhost:2370/ghost/#/site to include #/signin
-(xhr)
-GET 200 /ghost/api/v3/admin/users/me/?include=roles
-(xhr)
-GET 200 /ghost/api/v3/admin/site/
-(xhr)
-GET 200 /ghost/api/v3/admin/config/
-(xhr)
-GET 200 /ghost/api/v3/admin/settings/?group=site,theme,private,members,portal,newsletter,email,amp,labs,slack,unsplash,views,firstpromoter
-(xhr)
-GET 200 /ghost/api/v3/admin/notifications/
-(xhr)
-GET 200 /changelog.json
-AssertionError
-Timed out retrying after 4000ms: expected 'http://localhost:2370/ghost/#/site' to include '#/signin'
-cypress/integration/ghost/user-management/authentication-spec.js:111:16
-  109 |       
-  110 |       // Then the app must be /signin as a redirection of the system
-> 111 |       cy.url().should('include', '#/signin');
-      |                ^
-  112 |     });
-  113 | 
-  114 |   }); 
-View stack trace
- Print to console
+|Staff Invitation|If email field is null invite people|passed||
+|Staff Invitation|Should invite people|passed||
+|Staff Invitation|Should resend invitation|passed||
+|Staff Invitation|If email user is registered invite people|passed||
+|Staff User|user account change name null|passed||
+|Staff User|user account change name|passed||
+|Staff User|user account website|passed||
+|Staff User|user account change bio|passed||
+|Authentication Management|Should show an error message whether user and password are wrong|passed||
+|Authentication Management|Should show an error message whether the user is empty|passed||
+|Authentication Management|Should show an error message whether the password is empty|passed||
+|Authentication Management|Should show an error message whether the user and password are empty|passed||
+|Authentication Management|Should display an error message whether the user clicks on Forgot My Password btn, without email|passed||
+|Authentication Management|Should login with right user and password|passed||
+|Authentication Management|Should block the user to go to /site page if session is no longer active|failed|TEST BODY (xhr) GET 200 /ghost/api/v3/admin/site/ 1 visit http://localhost:2370/ghost/#/signin (xhr) GET (canceled) /ghost/api/v3/admin/authentication/setup/ 2 get input[name="identification"] (xhr) GET 403 /ghost/api/v3/admin/users/me/?include=roles (xhr) GET 200 /ghost/api/v3/admin/site/ (xhr) GET 200 /ghost/api/v3/admin/authentication/setup/ 3 type w.martinezq@uniandes.edu.co 4 get input[name="password"] 5 type AbcDefgHi#2021 6 get button.login 7 click (xhr) POST 201 /ghost/api/v3/admin/session 8 clearCookies 9 visit http://localhost:2370/ghost/#/signin 10 reload (xhr) GET (canceled) /ghost/api/v3/admin/config/ (xhr) GET (canceled) /ghost/api/v3/admin/settings/ group=site,theme,private,members,portal,newsletter,email,amp,labs,slack,unsplash,views,firstpromoter (xhr) GET (canceled) /ghost/api/v3/admin/users/me/ include=roles 11 url 12 assert expected http://localhost:2370/ghost/#/signin to include #/signin 13 wait 2000 (xhr) GET 200 /ghost/api/v3/admin/users/me/?include=roles (xhr) GET 200 /ghost/api/v3/admin/site/ (xhr) GET 200 /ghost/api/v3/admin/config/ (xhr) GET 200 /ghost/api/v3/admin/settings/?group=site,theme,private,members,portal,newsletter,email,amp,labs,slack,unsplash,views,firstpromoter (xhr) GET 200 /ghost/api/v3/admin/notifications/ (xhr) GET (canceled) /changelog.json (xhr) GET 200 /ghost/api/v3/admin/authentication/setup/ (page load) --page loaded-- (new url) http://localhost:2370/#/site 14 visit http://localhost:2370/ghost/#/site 15 url 16 assert expected http://localhost:2370/ghost/#/site to include #/signin (xhr) GET 200 /ghost/api/v3/admin/users/me/?include=roles (xhr) GET 200 /ghost/api/v3/admin/site/ (xhr) GET 200 /ghost/api/v3/admin/config/ (xhr) GET 200 /ghost/api/v3/admin/settings/ group=site,theme,private,members,portal,newsletter,email,amp,labs,slack,unsplash,views,firstpromoter (xhr) GET 200 /ghost/api/v3/admin/notifications/ (xhr) GET 200 /changelog.json AssertionError Timed out retrying after 4000ms: expected 'http://localhost:2370/ghost/#/site' to include '#/signin' cypress/integration/ghost/user-management/authentication-spec.js:111:16 109    110 // Then the app must be /signin as a redirection of the system > 111        cy.url().should('include', '#/signin'); ^ 112 }); 113  114   }); View stack trace Print to console|
 Password Management :: Handle errors
 Should show an error in both, Old password and New password inputs, when those values are emptyfailed
 BEFORE ALL
