@@ -19,24 +19,20 @@ ttp://localhost:2368/ghost/#/signin (xhr) GET 200 /ghost/api/v3/admin/config/ (x
 | Staff User  | user account change name|passed||
 | Staff User  | user account website|passed||
 | Staff User  | user account change bio|passed||
+| Authentication Management  | Should show an error message whether user and password are wrong|passed||
+| Authentication Management  | Should show an error message whether the user is empty|passed||
+| Authentication Management  |Should show an error message whether the user and password are empty|passed||
+| Authentication Management  |Should display an error message whether the user clicks on Forgot My Password btn, without email|passed||
+| Authentication Management  |Should login with right user and password|passed||
+| Authentication Management  |Should block the user to go to /site page if session is no longer active|passed||
+| Password Management  |Should show an error in both, Old password and New password inputs, when those values are empty|passed||
+| Password Management  |Should show an error whether the new password and old password doesnt match|passed||
+| Password Management  |Should show an error whether the new password contains less than 10 characters|passed||
+| Password Management  |Should show an error whether the new password is insecure|passed||
+| Password Management  |Should show update the password|passed||
+| Password Management  |should not be able to login with old password|passed||
 
-Authentication Management
-Should show an error message whether user and password are wrongpassed
-Should show an error message whether the user is emptypassed
-Should show an error message whether the password is emptypassed
-Should show an error message whether the user and password are emptypassed
-Should display an error message whether the user clicks on Forgot My Password btn, without emailpassed
-Should login with right user and passwordpassed
-Should block the user to go to /site page if session is no longer activepassed
-Password Management :: Handle errors
-Should show an error in both, Old password and New password inputs, when those values are emptypassed
-Should show an error whether the new password and old password doesnt matchpassed
-Should show an error whether the new password contains less than 10 characterspassed
-Should show an error whether the new password is insecurepassed
-Should show an error whether the new password is insecurepassed
-Password Management :: Update the Password
-Should show update the passwordpassed
-should not be able to login with old password
+
 
 ## Ejecución de test en versión 3.4
 
