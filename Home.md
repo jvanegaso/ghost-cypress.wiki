@@ -4,3 +4,5 @@ Welcome to the ghost-cypress wiki!
 ### [Descripción de los pros y contras de las herramientas](analisis-herramientas)
 
 ### [Reporte HTML - comparación visual - Cypress ](Reporte-de-Cypress-HTML)
+
+### [Reporte defectos encontrados en la ejecucion ]Reporte-de-defectos-encontrados
