@@ -3,7 +3,7 @@ Descripción de las funcionalidades de GHOST que se incluyen en las pruebas de c
 
 * User Management :
          - Autentication
-         - Password Manage
+* Password Manage:
          - update password
 * Post Management :
          - creación de post
