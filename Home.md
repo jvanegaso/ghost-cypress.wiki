@@ -5,4 +5,7 @@ Welcome to the ghost-cypress wiki!
 
 ### [Reporte HTML - comparación visual - Cypress ](Reporte-de-Cypress-HTML)
 
-### [Reporte defectos encontrados en la ejecucion ]Reporte-de-defectos-encontrados
+### [Reporte defectos encontrados en la ejecucion ](Reporte-de-defectos-encontrados)
+
+
+### [Funcionalidades de GHOST - comparación visual - Cypress ](Funcionalidades-de-GHOST)
