@@ -1,3 +1,19 @@
+# Ventajas y Desventajas de usar las Herramientas de comparación visual
+
+### Pros:
+* Facilita la identificación de cambios visuales entre versiones generadas. 
+* Control de los cambios mucho más estructurado. 
+* Es mucho más rápida y masiva la identificación de los cambios que si fuera manual. 
+
+
+### Contras:
+* Ante un cambio visual fuerte , puede generar un cambio completo de la prueba en las versiones
+* Añade niveles de abstracción pesados a los algoritmos 
+* Generación de muchos falsos positivos por diferencias como la posición del scroll como un ejemplo. 
+
+** Nota Importante !!  **
+El esfuerzo de la implementación de las herramientas de comparación visual generó mas retos técnicos y más esfuerzo en la herramienta de Cypress sobre la de cucumber. 
+
 # Ventajas y Desventajas de usar las Herramientas de Automatización
 
 **Herramientas utilizadas:**
