@@ -125,9 +125,12 @@ De esta forma es posible utitilizar los 3 tipos de orígenes de datos de prueba:
 | 29 | cambio de clave  | Pool de datos a-priori                    | cambio de clave adecuada                            | cypress\\integration\\ghost\\user-management\\update-password-spec.js |
 | 30 | cambio de clave  | Pool de datos a-priori                    | no permite ingresar con la clave anterior           | cypress\\integration\\ghost\\user-management\\update-password-spec.js |
 | 31 | header injection  | Pool de datos a-priori                    | Campos vacíos           | cypress\\integration\\ghost\\injection\\header-injection-spec.js |
-| 31 | invitar personas| Pool de datos a-priori                    | Campos vacíos           | cypress\\integration\\ghost\\staff\\invite-spec.js |
-
-
+| 32 | invitar personas| Pool de datos a-priori                    | Campos vacíos           | cypress\\integration\\ghost\\staff\\invite-spec.js |
+| 33 | lab acceso| Pool de datos a-priori                    | Seleccionar solo miembros           | cypress\\integration\\ghost\\staff\\lab-access-spec.js |
+| 34 | lab correo| Pool de datos a-priori                    | Campo vacío| cypress\\integration\\ghost\\staff\\lab-email-spec.js |
+| 35 | lab stripe| Pool de datos a-priori                    | Un solo valor| cypress\\integration\\ghost\\staff\\lab-stripe-spec.js |
+| 36 | lab stripe| Pool de datos a-dynamic| Valor email faker| cypress\\integration\\ghost\\staff\\lab-stripe-spec.js |
+| 37 | lab stripe| Pool de datos a-mixed| Valor mayor de 150 caracteres| cypress\\integration\\ghost\\staff\\lab-stripe-spec.js |
 
 
 
