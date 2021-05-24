@@ -16,3 +16,5 @@ Interfaz Labs Members support and newsletter:
 
 * [Al insertar un email para soporte correcto no lo valida](https://github.com/jvanegaso/ghost-cypress/issues/20)
 * [Al insertar un email en newsletter correcto no lo valida](https://github.com/jvanegaso/ghost-cypress/issues/21)
+* [Permite insertar código](https://github.com/jvanegaso/ghost-cypress/issues/22)
+
