@@ -157,3 +157,8 @@ De esta forma es posible utitilizar los 3 tipos de orígenes de datos de prueba:
 | 61 | Creación de tags  | Escenario aleatorio                  | tag con nombre y valor en la descripción generados aleatoriamente.         | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
 | 62 | Creación de tags  | Pool de datos (pseudo) aleatorio dinámico                 | tag con nombre y valor en la descripción generados aleatoriamente.         | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
 | 63 | Creación de tags  | Pool de datos a-priori                 | tag con nombre y valor en el campo slug .         | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
+| 64 | Creación de tags  | Pool de datos a-priori                 | tag con nombre y valor en el campo slug numérico.         | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
+| 65 | Creación de tags  | Pool de datos a-priori                 | tag con nombre y valor en el campo slug numèrico y caracteres especiales .         | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
+| 66 | Creación de tags  | Pool de datos a-priori                 | tag con nombre , color , slug y descripción.         | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
+| 67 | Creación de tags  | Pool de datos a-priori                 | tag con  valores de sentencias sql para el nombre         | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
+| 68 | Creación de tags  | Pool de datos a-priori                 | tag con nombre con inicio de caracter ','.         | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
