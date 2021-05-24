@@ -132,6 +132,20 @@ De esta forma es posible utitilizar los 3 tipos de orígenes de datos de prueba:
 | 36 | lab stripe| Pool de datos a-dynamic| Valor email faker| cypress\\integration\\ghost\\staff\\lab-stripe-spec.js |
 | 37 | lab stripe| Pool de datos a-mixed| Valor mayor de 150 caracteres| cypress\\integration\\ghost\\staff\\lab-stripe-spec.js |
 | 38 | lab suscripción| Pool de datos a-priori| Campo vacío| cypress\\integration\\ghost\\staff\\lab-suscription-spec.js |
-
+| 39 | Crear páginas  | Pool de datos a-priori                    | Titulo de página sin caracteres           | cypress\\integration\\ghost\\pages\\pages-create-spec.js |
+| 40 | Crear páginas  | Pool de datos (pseudo) aleatorio dinámico                    | Titulo de página con mas de 50 caracteres          | cypress\\integration\\ghost\\pages\\pages-create-spec.js  |
+| 41 | Publicar página  | Pool de datos a-priori                    | Creación de página, publicación de contenido           | cypress\\integration\\ghost\\pages\\pages-create-spec.js |
+| 42 | Despublicar página  | Pool de datos a-priori                    | Creación de página, despublicar contenido           | cypress\\integration\\ghost\\pages\\pages-unpublish-spec.js |
+| 43 | Borrar página  | Pool de datos a-priori                    | Creación de página, borrado de página           | cypress\\integration\\ghost\\pages\\pages-delete-spec.js |
+| 44 | General - Social account  | Pool de datos a-priori                    | url facebook llena, url twitter lleno           | cypress\\integration\\ghost\\general\\general-social-spec.js |
+| 45 | General - Social account  | Pool de datos a-priori                    | url facebook llena, url twitter vacio           | cypress\\integration\\ghost\\general\\general-social-spec.js |
+| 46 | General - Social account  | Pool de datos (pseudo) aleatorio dinámico                  | url facebook vacio, url twitter lleno          | cypress\\integration\\ghost\\general\\general-social-spec.js |
+| 47 | General - Social account  | Pool de datos (pseudo) aleatorio dinámico                   | url facebook vacio, url twitter vacio           | cypress\\integration\\ghost\\general\\general-social-spec.js |
+| 48 | General - Social account  | Pool de datos (pseudo) aleatorio dinámico             | url facebook >= 100 caracteres           | cypress\\integration\\ghost\\general\\general-social-spec.js |
+| 49 | General - Advanced settings  | Pool de datos a-priori                    | metadata vacio, descripción vacia          | cypress\\integration\\ghost\\general\\general-metadata-spec.js |
+| 50 | General - Advanced settings  | Escenario aleatorio.                   | metadata lleno, descripción vacia          | cypress\\integration\\ghost\\general\\general-metadata-spec.js |
+| 51 | General - Advanced settings  | Escenario aleatorio.                    | metadata llena, descripción vacia           | cypress\\integration\\ghost\\general\\general-metadata-spec.js |
+| 52 | General - Advanced settings  | Pool de datos (pseudo) aleatorio dinámico                   | metadata > 60 caracteres           | cypress\\integration\\ghost\\general\\general-metadata-spec.js |
+| 53 | General - Advanced settings  | Pool de datos (pseudo) aleatorio dinámico                  | descripción > 60 caracteres           | cypress\\integration\\ghost\\general\\general-metadata-spec.js |
 
 
