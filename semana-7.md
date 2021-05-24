@@ -131,6 +131,7 @@ De esta forma es posible utitilizar los 3 tipos de orígenes de datos de prueba:
 | 35 | lab stripe| Pool de datos a-priori                    | Un solo valor| cypress\\integration\\ghost\\staff\\lab-stripe-spec.js |
 | 36 | lab stripe| Pool de datos a-dynamic| Valor email faker| cypress\\integration\\ghost\\staff\\lab-stripe-spec.js |
 | 37 | lab stripe| Pool de datos a-mixed| Valor mayor de 150 caracteres| cypress\\integration\\ghost\\staff\\lab-stripe-spec.js |
+| 38 | lab suscripción| Pool de datos a-priori| Campo vacío| cypress\\integration\\ghost\\staff\\lab-suscription-spec.js |
 
 
 
