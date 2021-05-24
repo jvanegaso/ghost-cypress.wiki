@@ -147,5 +147,13 @@ De esta forma es posible utitilizar los 3 tipos de orígenes de datos de prueba:
 | 51 | General - Advanced settings  | Escenario aleatorio.                    | metadata llena, descripción vacia           | cypress\\integration\\ghost\\general\\general-metadata-spec.js |
 | 52 | General - Advanced settings  | Pool de datos (pseudo) aleatorio dinámico                   | metadata > 60 caracteres           | cypress\\integration\\ghost\\general\\general-metadata-spec.js |
 | 53 | General - Advanced settings  | Pool de datos (pseudo) aleatorio dinámico                  | descripción > 60 caracteres           | cypress\\integration\\ghost\\general\\general-metadata-spec.js |
-
-
+| 54 | Creación de tags  | Pool de datos a-priori                  | tag con nombre vacío           | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
+| 55 | Creación de tags  | Pool de datos a-priori                  | tag con nombre con caracteres  especiales          | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
+| 56 | Creación de tags  | Pool de datos a-priori                  | tag con nombre solo caracteres string válidos          | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
+| 57 | Creación de tags  | Escenario aleatorio.                | tag con nombre aleatorio         | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
+| 58 | Creación de tags  | Pool de datos a-priori                  | tag con nombre válido e identificador de color inexistente          | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
+| 59 | Creación de tags  | Pool de datos a-priori                  | tag con nombre válido e identificador de color vàlido          | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
+| 60 | Creación de tags  | Pool de datos a-priori                  | tag con nombre válido e identificador de color vàlido  y valor en la descripción         | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
+| 61 | Creación de tags  | Escenario aleatorio                  | tag con nombre y valor en la descripción generados aleatoriamente.         | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
+| 62 | Creación de tags  | Pool de datos (pseudo) aleatorio dinámico                 | tag con nombre y valor en la descripción generados aleatoriamente.         | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
+| 63 | Creación de tags  | Pool de datos a-priori                 | tag con nombre y valor en el campo slug .         | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
