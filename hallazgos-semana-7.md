@@ -12,3 +12,6 @@ Interfaz Labs Members monthly and yearly price:
 * [Al insertar una cadena mayor de 30 números lo redondea con decimales](https://github.com/jvanegaso/ghost-cypress/issues/18)
 * [En campo year al insertar una cadena mayor de 30 números lo redondea con decimaless](https://github.com/jvanegaso/ghost-cypress/issues/19)
 
+Interfaz Labs Members support:
+
+* [Al insertar un email para soporte correcto no lo valida](https://github.com/jvanegaso/ghost-cypress/issues/18)
