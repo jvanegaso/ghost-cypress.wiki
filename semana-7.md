@@ -162,3 +162,8 @@ De esta forma es posible utitilizar los 3 tipos de orígenes de datos de prueba:
 | 66 | Creación de tags  | Pool de datos a-priori                 | tag con nombre , color , slug y descripción.         | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
 | 67 | Creación de tags  | Pool de datos a-priori                 | tag con  valores de sentencias sql para el nombre         | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
 | 68 | Creación de tags  | Pool de datos a-priori                 | tag con nombre con inicio de caracter ','.         | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
+| 69 | Creación de post  | Pool de datos a-priori                 | título y post con valores válidos         | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
+| 70 | Creación de tags  | Pool de datos a-priori                 | título y descripciones vacios         | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
+| 71 | Creación de tags  | Pool de datos a-priori                 | título del post numèrico        | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
+| 72 | Creación de tags  | Pool de datos a-priori                 | título del post con caracteres especiales        | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
+| 73 | Creación de tags  | Pool de datos a-priori                 | título del post con sentecias sql        | cypress\\integration\\ghost\\tags\\tags-manage-v2-spec.js |
