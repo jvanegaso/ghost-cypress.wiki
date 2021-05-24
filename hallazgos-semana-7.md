@@ -6,3 +6,7 @@ Interfaz My Profile:
 * [Mensaje de error equivocado en interfaz de login](https://github.com/jvanegaso/ghost-cypress/issues/9)
 * [Injection SQL permitido en My Profile](https://github.com/jvanegaso/ghost-cypress/issues/10)
 * [Límite de nombre de usuario no corresponde con el de la BD](https://github.com/jvanegaso/ghost-cypress/issues/11)
+
+Interfaz Labs Members:
+
+* [Al insertar una cadena mayor de 30 números lo redondea con decimales](https://github.com/jvanegaso/ghost-cypress/issues/8)
