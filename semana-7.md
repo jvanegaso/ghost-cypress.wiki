@@ -124,6 +124,7 @@ De esta forma es posible utitilizar los 3 tipos de orígenes de datos de prueba:
 | 28 | cambio de bio    | Escenario aleatorio.                      | website correcta                                    | cypress\\integration\\ghost\\user-management\\bio-spec.js             |
 | 29 | cambio de clave  | Pool de datos a-priori                    | cambio de clave adecuada                            | cypress\\integration\\ghost\\user-management\\update-password-spec.js |
 | 30 | cambio de clave  | Pool de datos a-priori                    | no permite ingresar con la clave anterior           | cypress\\integration\\ghost\\user-management\\update-password-spec.js |
+| 31 | header injection  | Pool de datos a-priori                    | Campos vacíos           | cypress\\integration\\ghost\\injection\\header-injection-spec.js |
 
 
 
