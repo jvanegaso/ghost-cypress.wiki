@@ -9,4 +9,4 @@ Interfaz My Profile:
 
 Interfaz Labs Members:
 
-* [Al insertar una cadena mayor de 30 números lo redondea con decimales](https://github.com/jvanegaso/ghost-cypress/issues/8)
+* [Al insertar una cadena mayor de 30 números lo redondea con decimales](https://github.com/jvanegaso/ghost-cypress/issues/18)
