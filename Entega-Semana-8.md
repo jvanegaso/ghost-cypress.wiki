@@ -16,7 +16,7 @@ https://drive.google.com/file/d/1tgEhtd3lfEjzXTxqN8mHnme3-c3RE4cX/view?usp=shari
      *  https://docs.google.com/presentation/d/1AIEmj23HMFcJKAtyoMzc_DVmGeu7cXE2YfhhrtJEbvY/edit?usp=sharing 
 
 ## Sistema de registro de incidencias : 
-     * Favor dirigirse a la sección de "Issues" de este repositorio. 
+     * Favor dirigirse a la sección de "Issues" de este repositorio.  : https://github.com/jvanegaso/ghost-cypress/issues
 
 ***
 
