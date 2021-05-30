@@ -8,7 +8,7 @@ https://drive.google.com/file/d/1W0AG0f0jSWdUzbhoHU1DPS9zbd7KC6jq/view?usp=shari
      *  Video de presentación de la estrategia de pruebas del equipo : 
 
 
-## Documento de inventario de pruebas : 
+## Documento de  inventario de pruebas manuales : 
 https://drive.google.com/file/d/1tgEhtd3lfEjzXTxqN8mHnme3-c3RE4cX/view?usp=sharing
 
 ## Retrospectiva DAKI del equipo
