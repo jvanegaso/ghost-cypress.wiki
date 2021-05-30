@@ -8,6 +8,9 @@ https://drive.google.com/file/d/1W0AG0f0jSWdUzbhoHU1DPS9zbd7KC6jq/view?usp=shari
      *  Video de presentación de la estrategia de pruebas del equipo : 
 
 
+## Documento de inventario de pruebas : 
+https://drive.google.com/file/d/1tgEhtd3lfEjzXTxqN8mHnme3-c3RE4cX/view?usp=sharing
+
 ## Retrospectiva DAKI del equipo
 ![Retro](https://user-images.githubusercontent.com/78834162/120114570-55200c80-c145-11eb-8e9c-a04b06b145a8.png)
      *  https://docs.google.com/presentation/d/1AIEmj23HMFcJKAtyoMzc_DVmGeu7cXE2YfhhrtJEbvY/edit?usp=sharing 
