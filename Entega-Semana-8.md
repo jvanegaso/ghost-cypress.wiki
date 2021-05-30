@@ -17,3 +17,11 @@ https://drive.google.com/file/d/1tgEhtd3lfEjzXTxqN8mHnme3-c3RE4cX/view?usp=shari
 
 ## Sistema de registro de incidencias : 
      * Favor dirigirse a la sección de "Issues" de este repositorio. 
+
+***
+
+## Pasos para Ejecutar los tipos de prueba
+
+Puede utilizar el [TAG VRT](https://github.com/jvanegaso/ghost-cypress/releases/tag/VRT) Para hacer pruebas de regresión visual
+
+Puede utilizar el [TAG E2E](https://github.com/jvanegaso/ghost-cypress/releases/tag/e2e) Para hacer pruebas automatizadas incluídas las de Pool de datos.
