@@ -5,7 +5,8 @@ https://drive.google.com/file/d/1W0AG0f0jSWdUzbhoHU1DPS9zbd7KC6jq/view?usp=shari
 
 ## Presentación de la estrategia de pruebas 
      *  Presentación de apoyo  : https://drive.google.com/file/d/13P1L3FkhXV9DjHD-L5660oCLxCqIr0kq/view?usp=sharing
-     *  Video de presentación de la estrategia de pruebas del equipo : 
+     *  Video de presentación de la estrategia de pruebas del equipo (Link zoom - Psw :4ZwTAH+E ): https://uniandes-edu-co.zoom.us/rec/share/x0Kw6QeczqyqmNjfh5IbSFhI-wcsbLpuUmhqtzruTLWXhjv_O1o6riZdP2DuLEJI.vjwMiSrGa1vb0WCA?startTime=1622394671000
+     *  Archivo compartido con el video de la presentación de la estrategia de pruebas del equipo : 
 
 
 ## Documento de  inventario de pruebas manuales : 
